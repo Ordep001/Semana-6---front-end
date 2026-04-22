@@ -1,0 +1,32 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.banner-texto {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+/* AJUSTE TEXTO */
+.banner-texto h2 {
+    font-size: 40px;
+}
+
+.banner-texto p {
+    font-size: 18px;
+}
