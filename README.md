@@ -12,16 +12,18 @@ No trabalho dessa semana vamos alterar o projeto para que a responsividade da ho
 
 - Nome: Pedro Henrique da Costa Cunha
 - Matricula: 910998
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Proposta de projeto escolhida: Site Informativo.
+- Breve descrição sobre seu projeto: Site que traz informações a respeito de grandes autores, suas importantes obras e contribuições para a sociedade, como Machado de Assis, Clarice Lispector e Jorge Amado.
 
 ## Print da versão responsiva com Bootstrap [DESKTOP]
 
-<<  COLOQUE A IMAGEM AQUI >>
+<img width="1366" height="768" alt="Captura de Tela (9)" src="https://github.com/user-attachments/assets/9e42c2e6-9215-4f60-acac-41c78574e024" />
+
 
 ## Print da versão responsiva com Bootstrap [MOBILE] (*)
 
-<<  COLOQUE A IMAGEM AQUI >>
+<img width="1080" height="2340" alt="Screenshot_20260422_205443_Chrome" src="https://github.com/user-attachments/assets/a49a0e5c-2149-4bda-ae2a-1c14e56c6519" />
+
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
